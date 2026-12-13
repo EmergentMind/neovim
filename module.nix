@@ -1,7 +1,6 @@
 inputs:
 {
   config,
-  wlib,
   lib,
   pkgs,
   ...
@@ -52,10 +51,6 @@ in
         lazy = true;
         data = lib.attrValues {
           inherit (pkgs.vimPlugins)
-            avante-nvim
-
-            # These are already in config.specs.completions:
-            # blink-cmp-avante
             ;
         };
       };
@@ -64,7 +59,6 @@ in
         lazy = true;
         data = lib.attrValues {
           inherit (pkgs.vimPlugins)
-            blink-cmp-avante # TODO: setup
             # blink-cmp-npm #TODO: setup maybe
             ;
         };
